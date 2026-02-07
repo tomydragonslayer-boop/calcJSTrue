@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+    <section class="calc_body">
+        <input type="text" disabled id="calc_input"> <br> <br>
+        <button class="keys" onclick="show_num(1)">1</button>
+        <button class="keys" onclick="show_num(2)">2</button>
+        <button class="keys" onclick="show_num(3)">3</button>
+        <button class="keys" onclick="clear_input()">clear</button>
+        <button class="keys" onclick="show_num(4)">4</button> <br> <br>
+        <button class="keys" onclick="show_num(5)">5</button>
+        <button class="keys" onclick="show_num(6)">6</button>
+        <button class="keys" onclick="show_num('+')">+</button>
+        <button class="keys" onclick="show_num(7)">7</button>
+        <button class="keys" onclick="show_num(8)">8</button>
+        <button class="keys" onclick="show_num(9)">9</button> <br><br>
+
+        
+        <button class="keys" onclick="show_num('-')">-</button>
+
+        <button class="keys" onclick="show_num(0)">0</button>
+
+        
+        <button class="keys" onclick="show_num('/')">/</button>
+        <button class="keys" onclick="show_num('*')">*</button>
+
+
+
+        <button class="keys" onclick="calc()">=</button>
+    </section>
+    
+
+
+
+    <script>
+        function show_num(number) {
+            calc_input.value+=number
+        }
+
+        function calc() {
+            let ans = eval(calc_input.value)
+            calc_input.value = ans
+        }
+        function clear_input() {
+            calc_input.value = ""
+        }
+        //make the calculator look like a real one
+    </script>
+</body>
+</html>
